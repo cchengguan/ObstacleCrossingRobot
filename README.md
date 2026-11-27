@@ -1,6 +1,6 @@
 # ObstacleCrossingRobot
 
-An Arduino robot that drives forward, stops at an obstacle, moves a servo, then reverses.
+An Arduino robot that drives forward, crosses a ram, climbs over a block and stops at a wall before moving the servo to fire the ping pong ball over the wall. then reverses back to its starting position.
 
 **Main code:** `reverse/reverse.ino`
 
